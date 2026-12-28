@@ -216,6 +216,7 @@ display: none;
 }
 .module-split{
 flex-direction: row;
+min-height: (100vh - 80px);
 }
 .module-split.reverse-desktop{
 flex-direction: row-reverse;
