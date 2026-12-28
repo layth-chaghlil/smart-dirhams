@@ -79,7 +79,7 @@ padding:  24px;
 text-align: center;
 }
 .hero-top ,
-.hero-botttom
+.hero-bottom
 {
   position: relative;
   z-index: 2;
@@ -142,7 +142,7 @@ margin-bottom: 12px;
 .module-split{
 display: flex;
 flex-direction: column;
-min-height: ( 100vh - 76px);
+min-height: calc( 100vh - 76px);
 }
 .green-panel{
 background-color: #32cd32;
@@ -217,7 +217,7 @@ display: none;
 }
 .module-split{
   flex-direction: row;
-min-height: (100vh - 80px);
+min-height:  calc(100vh - 80px);
 }
 .module-split.reverse-desktop{
 flex-direction: row-reverse;
